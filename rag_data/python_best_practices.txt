@@ -1,0 +1,39 @@
+Python Best Practices and Common Mistakes:
+
+1. NAMING CONVENTIONS:
+- Use snake_case for variables and functions: my_variable, calculate_total
+- Use PascalCase for classes: MyClass, UserAccount
+- Use UPPER_CASE for constants: MAX_SIZE, PI
+- Avoid single letter variables except in loops
+
+2. FUNCTIONS:
+- Every function should have a docstring explaining what it does
+- Functions should do ONE thing only
+- Keep functions short, ideally under 20 lines
+- Always validate input parameters
+
+3. ERROR HANDLING:
+- Always use try/except blocks for code that might fail
+- Never use bare except, always specify the exception type
+- Always close files and connections in finally blocks
+- Use context managers (with statement) for file handling
+
+4. COMMON PYTHON BUGS:
+- Mutable default arguments: def func(x, lst=[]) is wrong
+- Not handling None returns
+- Off by one errors in loops and slices
+- Modifying a list while iterating over it
+- Not closing file handles
+
+5. CODE QUALITY:
+- Remove unused imports and variables
+- Avoid deeply nested code, max 3 levels
+- Use list comprehensions instead of loops where readable
+- Add type hints to function parameters
+- Keep lines under 79 characters (PEP8)
+
+6. SECURITY:
+- Never hardcode passwords or API keys
+- Always sanitize user inputs
+- Use environment variables for sensitive data
+- Never use eval() on user input

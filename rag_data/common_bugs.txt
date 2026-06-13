@@ -1,0 +1,54 @@
+Common Programming Bugs and How to Fix Them:
+
+1. NULL/NONE ERRORS:
+- Always check if a value is None before using it
+- Bad: print(user.name) 
+- Good: if user is not None: print(user.name)
+
+2. INDEX OUT OF RANGE:
+- Always check list length before accessing by index
+- Bad: first = my_list[0]
+- Good: first = my_list[0] if my_list else None
+
+3. INFINITE LOOPS:
+- Always make sure loop condition will eventually become False
+- Always have a break condition in while loops
+- Bad: while True: do_something()
+- Good: while True: do_something(); if done: break
+
+4. WRONG VARIABLE SCOPE:
+- Variables defined inside functions are not accessible outside
+- Use return statements to pass values out of functions
+- Avoid using global variables
+
+5. STRING ERRORS:
+- Strings are immutable, you cannot change them in place
+- Always use proper string formatting
+- Bad: "Hello " + number (TypeError)
+- Good: f"Hello {number}"
+
+6. DIVISION ERRORS:
+- Always check for zero before dividing
+- Bad: result = a / b
+- Good: result = a / b if b != 0 else 0
+
+7. INDENTATION ERRORS:
+- Python uses indentation to define code blocks
+- Always use 4 spaces, never mix tabs and spaces
+- Wrong indentation causes unexpected behavior
+
+8. COMPARISON ERRORS:
+- Use == for value comparison
+- Use is for identity comparison (only for None, True, False)
+- Bad: if x == None
+- Good: if x is None
+
+9. MISSING RETURN STATEMENT:
+- Functions without return statement return None
+- Always explicitly return a value from functions
+- Check all code paths have a return statement
+
+10. TYPE ERRORS:
+- Python is dynamically typed but types still matter
+- Always validate types of inputs
+- Use isinstance() to check types safely
